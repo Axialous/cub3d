@@ -1,0 +1,20 @@
+NO ./textures/factory/north.png
+SO ./textures/factory/south.png 
+WE ./textures/factory/west.png
+EA ./textures/factory/east.png
+DOOR ./textures/factory/door.png
+
+F 119,75,75
+C 0,100,100
+
+  1     1
+ 111111111
+11100000111
+ 100000001
+ 100000001
+ 1000N0001
+ 100000001
+ 100000001
+11100000111
+ 111111111
+  1     1

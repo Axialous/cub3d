@@ -1,0 +1,16 @@
+
+
+NO ./textures/north.png
+SO ./textures/south.png
+WE ./textures/west.png
+EA ./textures/east.png
+ERR 255,127,0
+
+F 127,65,10 er
+C 65,65,
+
+  1111 1111
+  100000001
+  10E000W01
+  1000&0001
+  111111111
