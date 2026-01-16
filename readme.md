@@ -12,7 +12,7 @@ Carte de base :
 ./cub3d maps/b_minotaurus.cub
 ```
 
-Autre cartes :
+Autres cartes :
 
 ```
 ./cub3d maps/<map>
